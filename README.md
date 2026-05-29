@@ -111,7 +111,7 @@ $ python train.py config/train_wudaocorpus.py
 DDP模式在4个GPU上运行示例：
 $ torchrun --standalone --nproc_per_node=4 train.py config/train_wudaocorpus.py
 
-DDP模式在2个节点共8个GPU上运行示例：
+DDP模式在2个节点，每个节点8张GPU：
 - 在主节点(IP: 123.456.123.456)运行：
 $ torchrun --nproc_per_node=8 --nnodes=2 --node_rank=0 --master_addr=123.456.123.456 --master_port=1234 train.py config/train_wudaocorpus.py
 - 在工作节点运行：
